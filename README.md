@@ -5,6 +5,7 @@
 <html lang="ru">
 
 <head>
+    <meta name="google-site-verification" content="ExYEUmeFtqckM-TjfxvrznTl8-gRW9b-NhcD_i-jb4c" />
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Grand Line — One Piece Encyclopedia</title>
